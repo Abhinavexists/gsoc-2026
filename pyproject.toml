@@ -1,0 +1,13 @@
+[project]
+name = "gsoc-2026"
+version = "0.1.0"
+description = "This is evaluation test for HumanAI Foundation"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.4",
+    "open3d>=0.19.0",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+]

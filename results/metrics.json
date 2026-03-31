@@ -1,0 +1,240 @@
+{
+  "pipeline": "HealingStones Fragment Reconstruction",
+  "stela": "NAR_ST_43B (Naranjo Stela 43B)",
+  "n_fragments_processed": 7,
+  "n_pairs_evaluated": 21,
+  "n_successful_pairs": 14,
+  "mean_icp_fitness_successful": 0.7067495969751318,
+  "mean_icp_rmse_successful": 2.8838234743703492,
+  "total_elapsed_seconds": 12.5,
+  "fragments": [
+    {
+      "fid": "FR_15",
+      "raw_vertices": 16327,
+      "processed_vertices": 16327,
+      "voxel_size": 0.8,
+      "n_break_surfaces_detected": 1
+    },
+    {
+      "fid": "FR_13",
+      "raw_vertices": 61311,
+      "processed_vertices": 4352,
+      "voxel_size": 1.0895164972949867,
+      "n_break_surfaces_detected": 1
+    },
+    {
+      "fid": "FR_14",
+      "raw_vertices": 65056,
+      "processed_vertices": 3616,
+      "voxel_size": 1.1870818844622326,
+      "n_break_surfaces_detected": 1
+    },
+    {
+      "fid": "FR_12",
+      "raw_vertices": 155260,
+      "processed_vertices": 4674,
+      "voxel_size": 1.5677551530730154,
+      "n_break_surfaces_detected": 1
+    },
+    {
+      "fid": "FR_16",
+      "raw_vertices": 195698,
+      "processed_vertices": 4883,
+      "voxel_size": 1.7635230801118658,
+      "n_break_surfaces_detected": 1
+    },
+    {
+      "fid": "FR_10",
+      "raw_vertices": 3990451,
+      "processed_vertices": 6870,
+      "voxel_size": 6.570938972038801,
+      "n_break_surfaces_detected": 2
+    },
+    {
+      "fid": "FR_02",
+      "raw_vertices": 12950276,
+      "processed_vertices": 6274,
+      "voxel_size": 12.659693692975347,
+      "n_break_surfaces_detected": 1
+    }
+  ],
+  "pairwise_matches": [
+    {
+      "pair": "FR_16 \u2194 FR_02",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 1.0,
+      "icp_rmse": 9.01118140526624,
+      "success": true
+    },
+    {
+      "pair": "FR_15 \u2194 FR_16",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.8982054265939854,
+      "icp_rmse": 1.2503583679585433,
+      "success": true
+    },
+    {
+      "pair": "FR_10 \u2194 FR_02",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.8754002911208152,
+      "icp_rmse": 9.462458511523906,
+      "success": true
+    },
+    {
+      "pair": "FR_15 \u2194 FR_14",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.8378146628284436,
+      "icp_rmse": 0.8146884610935694,
+      "success": true
+    },
+    {
+      "pair": "FR_12 \u2194 FR_10",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.8329054343175011,
+      "icp_rmse": 5.527919124839036,
+      "success": true
+    },
+    {
+      "pair": "FR_16 \u2194 FR_10",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.7866065943067786,
+      "icp_rmse": 4.6617171935582356,
+      "success": true
+    },
+    {
+      "pair": "FR_12 \u2194 FR_16",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.7402652973898161,
+      "icp_rmse": 1.3831149812578392,
+      "success": true
+    },
+    {
+      "pair": "FR_13 \u2194 FR_16",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.7189797794117647,
+      "icp_rmse": 1.3285658631885415,
+      "success": true
+    },
+    {
+      "pair": "FR_15 \u2194 FR_13",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.5863906412690635,
+      "icp_rmse": 0.9349214379573713,
+      "success": true
+    },
+    {
+      "pair": "FR_15 \u2194 FR_12",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.5754272064678141,
+      "icp_rmse": 1.1597713443799946,
+      "success": true
+    },
+    {
+      "pair": "FR_14 \u2194 FR_16",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.558075221238938,
+      "icp_rmse": 1.4119559159568353,
+      "success": true
+    },
+    {
+      "pair": "FR_13 \u2194 FR_14",
+      "ransac_fitness": 0.49034926470588236,
+      "ransac_rmse": 1.3177470114742944,
+      "icp_fitness": 0.5282628676470589,
+      "icp_rmse": 0.9312073107128187,
+      "success": true
+    },
+    {
+      "pair": "FR_14 \u2194 FR_12",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.5165929203539823,
+      "icp_rmse": 1.2031835538374414,
+      "success": true
+    },
+    {
+      "pair": "FR_13 \u2194 FR_12",
+      "ransac_fitness": 0.44577205882352944,
+      "ransac_rmse": 1.6247146105976737,
+      "icp_fitness": 0.43956801470588236,
+      "icp_rmse": 1.2924851696545112,
+      "success": true
+    },
+    {
+      "pair": "FR_15 \u2194 FR_10",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.0,
+      "icp_rmse": 0.0,
+      "success": false
+    },
+    {
+      "pair": "FR_15 \u2194 FR_02",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.0,
+      "icp_rmse": 0.0,
+      "success": false
+    },
+    {
+      "pair": "FR_13 \u2194 FR_10",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.0,
+      "icp_rmse": 0.0,
+      "success": false
+    },
+    {
+      "pair": "FR_13 \u2194 FR_02",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.0,
+      "icp_rmse": 0.0,
+      "success": false
+    },
+    {
+      "pair": "FR_14 \u2194 FR_10",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.0,
+      "icp_rmse": 0.0,
+      "success": false
+    },
+    {
+      "pair": "FR_14 \u2194 FR_02",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.0,
+      "icp_rmse": 0.0,
+      "success": false
+    },
+    {
+      "pair": "FR_12 \u2194 FR_02",
+      "ransac_fitness": 0.0,
+      "ransac_rmse": 0.0,
+      "icp_fitness": 0.0,
+      "icp_rmse": 0.0,
+      "success": false
+    }
+  ],
+  "assembly_log": [
+    "Base fragment: FR_16 (fitness sum=4.702)",
+    "  Placed FR_02 via FR_16 (fitness=1.000)",
+    "  Placed FR_15 via FR_16 (fitness=0.898)",
+    "  Placed FR_10 via FR_02 (fitness=0.875)",
+    "  Placed FR_14 via FR_15 (fitness=0.838)",
+    "  Placed FR_12 via FR_10 (fitness=0.833)",
+    "  Placed FR_13 via FR_16 (fitness=0.719)"
+  ]
+}
